@@ -1,0 +1,7 @@
+letter=input ("Enter a word: ")
+for i in letter:
+    if i=="a":
+        print("a is found")
+        break
+    else:
+        print("a is not found")
